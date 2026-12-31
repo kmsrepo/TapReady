@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+  <shortcut android:shortcutId="rail" android:icon="@drawable/train" android:shortcutShortLabel="@string/rail">
+    <intent android:action="local.nfc.tapready.RAIL" android:targetPackage="local.nfc.tapready" android:targetClass="local.nfc.tapready.MainActivity"/>
+  </shortcut>
+  <shortcut android:shortcutId="gov" android:icon="@drawable/tap" android:shortcutShortLabel="@string/id">
+    <intent android:action="local.nfc.tapready.ID" android:targetPackage="local.nfc.tapready" android:targetClass="local.nfc.tapready.MainActivity"/>
+  </shortcut>
+</shortcuts>

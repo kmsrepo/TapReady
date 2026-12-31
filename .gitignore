@@ -1,0 +1,10 @@
+/build/
+*.p12
+*.jks
+*.keystore
+**/keypass
+*.apk
+*.idsig
+local.properties
+.gradle/
+.idea/
